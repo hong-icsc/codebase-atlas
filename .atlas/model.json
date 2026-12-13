@@ -151,10 +151,11 @@
       "id": "readme",
       "quiet": true,
       "name": "Docs",
-      "summary": "README and changelog",
+      "summary": "README, changelog, contributor guide",
       "paths": [
        "README.md",
-       "CHANGELOG.md"
+       "CHANGELOG.md",
+       "CONTRIBUTING.md"
       ]
      }
     ]
@@ -291,7 +292,9 @@
   "README.md": "What Atlas is and how to install it.",
   "CHANGELOG.md": "Release notes.",
   "custom-extensions.test.mjs": "Files of unknown languages still land on the map.",
-  "viewer.html": "The map page; the builder pastes data in."
+  "viewer.html": "The map page; the builder pastes data in.",
+  "editor-url.test.mjs": "Editor link follows editorUrl; empty hides it.",
+  "CONTRIBUTING.md": "How the code is laid out; what PRs need."
  },
  "extensions": [
   ".mjs",
